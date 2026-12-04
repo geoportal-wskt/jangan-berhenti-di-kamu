@@ -1,0 +1,3 @@
+Waskita Knowledge Threads — revisi berdasarkan 00 Buku Pengetahuan - Revisi 1.pdf (104 halaman).
+Perubahan: Bab 2 kasus pierhead tanpa kode BLT, Bab 3 diselaraskan dengan isi PDF, Askita tampil bold+italic, dan Bab 4 hanya diagram fotogrametri.
+Untuk GitHub: unggah/replace index.html, content.js, PDF terbaru dan folder assets dari ZIP ini ke root repository yang sama, lalu Commit changes. Jangan mengganti nama repository agar QR tetap berlaku.
