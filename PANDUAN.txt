@@ -1,0 +1,1 @@
+Upload semua isi folder ini ke Netlify (index.html, content.js, PDF, dan file lainnya jika ada). Paket ini sudah diperbarui berdasarkan PDF terbaru dan gambar pada Threads sudah di-embed ke content.js agar tidak mudah hilang.
