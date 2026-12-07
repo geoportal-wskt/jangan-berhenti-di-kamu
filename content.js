@@ -3,7 +3,7 @@ window.BOOK_CONTENT = {
   "siteSubtitle": "KNOWLEDGE THREADS",
   "intro": "Setiap pekerjaan menyimpan cerita.",
   "introDetail": "Lima bab. Lima pertanyaan besar. Baca singkatnya, ikuti ceritanya, lalu ikut tantangannya.",
-  "fullBookUrl": "https://heyzine.com/flip-book/1cba2f95a5.html",
+  "fullBookUrl": "https://muhnlF.s.gy/JBDK-KM",
   "about": "Rangkuman interaktif dari buku “Jangan Berhenti di Kamu!” edisi terbaru (2026) yang disusun Departemen Teknik – Divisi Infrastruktur. Berisi inti pembelajaran, cerita proyek, dan kuis tiap bab. Untuk isi lengkap dan konteks sumber, buka flipbook melalui menu Baca Buku Lengkap.",
   "chapters": [
     {
@@ -81,7 +81,7 @@ window.BOOK_CONTENT = {
           "caption": ""
         }
       ],
-      "bookUrl": "https://heyzine.com/flip-book/1cba2f95a5.html",
+      "bookUrl": "https://muhnlF.s.gy/JBDK-KM",
       "qr": "assets/quiz-bab-1.png",
       "quizUrl": "https://www.menti.com/aldj15t4jazn?source=qr-page",
       "mentimeterUrl": "https://www.menti.com/aldj15t4jazn?source=qr-page"
@@ -168,7 +168,7 @@ window.BOOK_CONTENT = {
           "caption": ""
         }
       ],
-      "bookUrl": "https://heyzine.com/flip-book/1cba2f95a5.html",
+      "bookUrl": "https://muhnlF.s.gy/JBDK-KM",
       "qr": "assets/quiz-bab-2.png",
       "quizUrl": "https://wordwall.net/resource/124820337?wwmethod=qr&wwref=4x2evvrepe3449vsgs4x",
       "mentimeterUrl": "https://wordwall.net/resource/124820337?wwmethod=qr&wwref=4x2evvrepe3449vsgs4x"
@@ -255,7 +255,7 @@ window.BOOK_CONTENT = {
           "caption": ""
         }
       ],
-      "bookUrl": "https://heyzine.com/flip-book/1cba2f95a5.html",
+      "bookUrl": "https://muhnlF.s.gy/JBDK-KM",
       "qr": "assets/quiz-bab-3.png",
       "quizUrl": "https://wordwall.net/resource/124822762?wwmethod=qr&wwref=pdbbjmusqvhsz01wsq8v",
       "mentimeterUrl": "https://wordwall.net/resource/124822762?wwmethod=qr&wwref=pdbbjmusqvhsz01wsq8v"
@@ -335,7 +335,7 @@ window.BOOK_CONTENT = {
           "caption": ""
         }
       ],
-      "bookUrl": "https://heyzine.com/flip-book/1cba2f95a5.html",
+      "bookUrl": "https://muhnlF.s.gy/JBDK-KM",
       "qr": "assets/quiz-bab-4.png",
       "quizUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=RdCsFpoeKkaDanGXf3barVNkwol--OxIiXRslU7yVrRURVpZTkFHVDhHM09BOTZaOEpCMzgzMVdLQi4u&origin=QRCode",
       "mentimeterUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=RdCsFpoeKkaDanGXf3barVNkwol--OxIiXRslU7yVrRURVpZTkFHVDhHM09BOTZaOEpCMzgzMVdLQi4u&origin=QRCode"
@@ -387,7 +387,7 @@ window.BOOK_CONTENT = {
           "caption": ""
         }
       ],
-      "bookUrl": "https://heyzine.com/flip-book/1cba2f95a5.html",
+      "bookUrl": "https://muhnlF.s.gy/JBDK-KM",
       "qr": "assets/quiz-bab-5.png",
       "quizUrl": "https://www.menti.com/alf681324ize?source=qr-page",
       "mentimeterUrl": "https://www.menti.com/alf681324ize?source=qr-page"
