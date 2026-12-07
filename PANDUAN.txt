@@ -1,0 +1,10 @@
+JBDK — Knowledge Threads | Update 7 Desember 2026
+
+ACUAN: KM Book-Jangan_Berhenti_di_Kamu.pdf (134 halaman).
+PEMBARUAN: identitas JBDK, 134 halaman pada halaman pembuka, 62 proyek Q3 2026 (30 September 2026), gambar infografis 62 proyek, diagram alur Bab 3 dari PDF terbaru, dan seluruh tombol Buku Lengkap menuju Heyzine.
+
+CARA UPLOAD GITHUB PAGES:
+Unggah isi folder ini (index.html, content.js, folder assets) ke root repository geoportal-wskt/jangan-berhenti-di-kamu. Ganti file lama jika diminta. Commit changes. Pastikan folder assets tidak terhapus.
+
+URL FLIPBOOK: https://heyzine.com/flip-book/1cba2f95a5.html
+NOTE: PDF versi lama sengaja tidak dimasukkan karena tombol buku lengkap sudah menuju Heyzine. Seluruh kuis dan QR tetap dipertahankan dari paket Threads sebelumnya.
